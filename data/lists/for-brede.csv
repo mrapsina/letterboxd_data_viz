@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Letterboxd list export v7
 Date,Name,Tags,URL,Description
 2025-10-17,for brede,,https://boxd.it/PzHn8,movies to become pretentious like me
@@ -36,3 +37,43 @@ Position,Name,Year,URL,Description
 31,Whiplash,2014,https://boxd.it/7bQA,
 32,Jojo Rabbit,2019,https://boxd.it/iEBG,
 33,What We Do in the Shadows,2014,https://boxd.it/7eQy,
+=======
+Letterboxd list export v7
+Date,Name,Tags,URL,Description
+2025-10-17,for brede,,https://boxd.it/PzHn8,movies to become pretentious like me
+
+Position,Name,Year,URL,Description
+1,12 Angry Men,1957,https://boxd.it/2auI,
+2,Amélie,2001,https://boxd.it/2aUc,
+3,Beautiful Boy,2018,https://boxd.it/g76Q,
+4,Big Fish,2003,https://boxd.it/2a3M,
+5,Breathless,1960,https://boxd.it/2aIK,
+6,Colorful,2010,https://boxd.it/4UG,
+7,Donnie Darko,2001,https://boxd.it/2b2A,
+8,Eternal Sunshine of the Spotless Mind,2004,https://boxd.it/6YK,
+9,Fantastic Mr. Fox,2009,https://boxd.it/1WyQ,
+10,Gone Girl,2014,https://boxd.it/6hQu,
+11,The Grand Budapest Hotel,2014,https://boxd.it/3ZqO,
+12,The Handmaiden,2016,https://boxd.it/948A,
+13,"I, Tonya",2017,https://boxd.it/dzR0,
+14,In Bruges,2008,https://boxd.it/20n8,
+15,Isle of Dogs,2018,https://boxd.it/dZrW,
+16,Little Miss Sunshine,2006,https://boxd.it/29EW,
+17,Léon: The Professional,1994,https://boxd.it/2b8S,
+18,Memories of Murder,2003,https://boxd.it/1TSo,
+19,Moonrise Kingdom,2012,https://boxd.it/2Wng,
+20,My Neighbor Totoro,1988,https://boxd.it/20eA,
+21,Parasite,2019,https://boxd.it/hTha,
+22,Ponyo,2008,https://boxd.it/1S0A,
+23,Princess Mononoke,1997,https://boxd.it/2b4w,
+24,Rango,2011,https://boxd.it/QPk,
+25,Rear Window,1954,https://boxd.it/2a6Q,
+26,The Royal Tenenbaums,2001,https://boxd.it/1YHU,
+27,The Shining,1980,https://boxd.it/29Nu,
+28,A Silent Voice: The Movie,2016,https://boxd.it/d99c,
+29,"Three Billboards Outside Ebbing, Missouri",2017,https://boxd.it/ceBS,
+30,Trainspotting,1996,https://boxd.it/29XY,
+31,Whiplash,2014,https://boxd.it/7bQA,
+32,Jojo Rabbit,2019,https://boxd.it/iEBG,
+33,What We Do in the Shadows,2014,https://boxd.it/7eQy,
+>>>>>>> bb7e7b12fabee5ebc67909d2e466c952ca1679bc
