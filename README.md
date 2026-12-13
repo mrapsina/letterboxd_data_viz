@@ -10,7 +10,11 @@ https://letterboxd.com/about/what-is-letterboxd/
 
 ## My Data
 
-You can download your Letterboxd data freely and get information about movies you watched, the ratings you gave them, and the watch dates, as well as your lists, comments, and so on. 
+You can download your Letterboxd data for free to access information about the movies you watched, the ratings you gave them, and your watch dates, as well as your lists, comments, and more. 
+
+## Contributing
+
+Contributions are always welcome! Feel free to contact me at mrapsina@gmail.com
 
 ## License
 
