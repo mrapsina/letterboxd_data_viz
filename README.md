@@ -12,6 +12,9 @@ https://letterboxd.com/about/what-is-letterboxd/
 
 You can download your Letterboxd data for free to access information about the movies you watched, the ratings you gave them, and your watch dates, as well as your lists, comments, and more. 
 
+## AI Declaration
+
+I have used Chat UiT to help me organise the code and find the right functions for my needs. The idea of the project, the ideas of what to analyze and how to visualise it, and the choice of colours were entirely human and made by me. 
 ## Contributing
 
 Contributions are always welcome! Feel free to contact me at mrapsina@gmail.com
